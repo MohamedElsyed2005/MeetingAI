@@ -1,0 +1,623 @@
+clip_path,reference,hypothesis
+clips/test/ES2004a_A_0000.wav,Hmm hmm hmm.,I
+clips/test/ES2004a_B_0001.wav,Are we we're not allowed to dim the lights so people can see that a bit better?,We were not like to dim lights so people can see that a bit better.
+clips/test/ES2004a_A_0002.wav,Yeah.,Yeah.
+clips/test/ES2004a_B_0003.wav,"Okay, that's fine.",Okay.
+clips/test/ES2004a_B_0004.wav,Am I supposed to be standing up there?,Am I supposed to be standing up there?
+clips/test/ES2004a_B_0005.wav,Yes.,Yes.
+clips/test/ES2004a_D_0006.wav,God.,Good.
+clips/test/ES2004a_D_0007.wav,"Jesus, it's gonna fall off.","Gee, this is gonna fall off if it doesn't let you put it on."
+clips/test/ES2004a_A_0008.wav,"Okay. Yep, yep.","Okay, yep, yep, yep."
+clips/test/ES2004a_A_0009.wav,Okay.,Okay.
+clips/test/ES2004a_B_0010.wav,"we will do some stuff, get to know each other a bit better to feel more comfortable with each other. Um then we'll go do tool training, talk about the project plan, discuss our own ideas and everything um and we've got twenty five minutes to do that, as far as I can understand.","We will do some stuff, get to know each other a bit better, feel more comfortable with each other. Then we'll go do tool training, talk about the project plan, discuss our own ideas and everything. And we've got 25 minutes to do that as far as I can understand."
+clips/test/ES2004a_B_0011.wav,"what we're thinking, how it's gonna go and then the detailed design, how we're actually gonna put it into practice and make it work.",what we're thinking how it's going to go and then the detailed design how we're actually going to put it into practice and make it work.
+clips/test/ES2004a_A_0012.wav,'Kay.,Thank you.
+clips/test/ES2004a_B_0013.wav,"Okay, right. We're gonna practice with the pens and draw our favourite animal on the white board, I'll go first, and um sum up the characteristics of that animal. So","Okay, right. We're going to practice with the pens and draw our favorite animal on the whiteboard. I'll go first. And sum up the characteristics of that animal."
+clips/test/ES2004a_A_0014.wav,Oops.,Thank you.
+clips/test/ES2004a_B_0015.wav,"Okay, I'll leave space for everyone else. Um","Okay, I'll leave space for everyone else."
+clips/test/ES2004a_B_0016.wav,What's missing?,That's my thing.
+clips/test/ES2004a_B_0017.wav,We're running out of blue.,We're running out of glue.
+clips/test/ES2004a_B_0018.wav,"Okay. I'm not gonna ask you to guess, I'm going to tell you that's supposed to be a tiger.","Okay, I'm not going to ask you to guess I'm going to tell you that's supposed to be a tiger."
+clips/test/ES2004a_A_0019.wav,Mm.,Thank you.
+clips/test/ES2004a_A_0020.wav,Mm-hmm.,you
+clips/test/ES2004a_B_0021.wav,"and independent,",and independent.
+clips/test/ES2004a_B_0022.wav,and,and
+clips/test/ES2004a_B_0023.wav,proud.,proud.
+clips/test/ES2004a_A_0024.wav,Cat.,Got it.
+clips/test/ES2004a_A_0025.wav,Where did this come from?,Where did this come from?
+clips/test/ES2004a_D_0026.wav,A kind of dog?,A kind of dog?
+clips/test/ES2004a_A_0027.wav,Yep.,Yep.
+clips/test/ES2004a_B_0028.wav,That's lovely.,That's lovely.
+clips/test/ES2004a_C_0029.wav,"uh scary,",Scary
+clips/test/ES2004a_C_0030.wav,"uh strong,",a strong
+clips/test/ES2004a_D_0031.wav,"I hope that clicks in, I'll just I'll hold it on, okay.",I hope that clicks in. I'll hold it on.
+clips/test/ES2004a_D_0032.wav,"Oops, oh dear, what happened there?",Oops. Oh dear. What happened there?
+clips/test/ES2004a_B_0033.wav,Technical help.,technical help.
+clips/test/ES2004a_D_0034.wav,Whoops.,but
+clips/test/ES2004a_B_0035.wav,Okay.,Okay.
+clips/test/ES2004a_C_0036.wav,"what everything's doing, 'cause I mean, menus on sort of new phones now they've sort of got all these pictures and stuff which makes it fairly obvious what you're trying to do.",why everything's doing because I mean menus on phones now they've got all these pictures and stuff which makes it fairly obvious what you're trying to do.
+clips/test/ES2004a_B_0037.wav,Mm.,Hmm.
+clips/test/ES2004a_A_0038.wav,Mm-hmm.,Mm-hmm.
+clips/test/ES2004a_D_0039.wav,Mm-hmm.,Mm-hmm.
+clips/test/ES2004b_B_0000.wav,Help.,Help.
+clips/test/ES2004b_B_0001.wav,It's up there? That screen's black.,What's up there? That screen's black.
+clips/test/ES2004b_B_0002.wav,"Alright, okay. Okay, that's fine.","All right, okay. Okay, that's fine."
+clips/test/ES2004b_D_0003.wav,Oh God.,"Oh, God."
+clips/test/ES2004b_B_0004.wav,Are we done?,I'm
+clips/test/ES2004b_B_0005.wav,"Right, okay um, this is our second meeting and I might be a bit all over the place. Um, right our agenda for today, do you want us to give you a second?","Right, okay. Right, our agenda for today, do you want us to give you a second?"
+clips/test/ES2004b_B_0006.wav,"I'll go over what we decided last meeting,",I'll go over what we decided last meeting.
+clips/test/ES2004b_A_0007.wav,Mm-hmm.,Mm-hmm.
+clips/test/ES2004b_B_0008.wav,"um,",Um...
+clips/test/ES2004b_B_0009.wav,"we decided upon a universal control, one handset for all, T_V_, video",We decided upon our universe of control. One handset for all TV videos.
+clips/test/ES2004b_B_0010.wav,"have a bit of oh oh you can see it, okay. Um dissonance between what our budget was and what we want it to look like. Um","I have a bit of, oh, you can see it. Okay."
+clips/test/ES2004b_B_0011.wav,"want it to look uncluttered, undaunting to the customer. We discussed a flip-open design, um reducing the size of the control and an electronic panel um for further features like programming, things like that.","We wanted to look uncluttered, undaunting to the customer. We discussed a flip-open design, reducing the size of the control and an electronic panel for further features like programming, things like that."
+clips/test/ES2004b_B_0012.wav,"Okay. Um, three presentations, I've got written here so",Okay. Three presentations I've got written here.
+clips/test/ES2004b_C_0013.wav,Thanks.,Thanks.
+clips/test/ES2004b_C_0014.wav,"What do I have to press? Oh, F_ eight?","What do I have to press? Oh, F8"
+clips/test/ES2004b_B_0015.wav,"Um, F_N_",and
+clips/test/ES2004b_C_0016.wav,Okay.,Okay.
+clips/test/ES2004b_C_0017.wav,Maybe,Maybe?
+clips/test/ES2004b_C_0018.wav,"Okay this is uh the working design, presented by me, the uh Industrial Designer extraordinaire.","Okay, this is the working design presented by me, the industrial designer extraordinaire."
+clips/test/ES2004b_C_0019.wav,"'Kay, this is where I went a bit mad with PowerPoint so. What the first thing question I asked was what are we trying to design? Well, a device which basically just sends the signal to the T_V_ to change its state, whether that be the power, or the channel um or the volume, everything is just um some sort of signal to change the state of the T_V_ or other appliance that it's sending the signal to.","This is where I went a bit mad with PowerPoint. The first thing the question I asked was what are we trying to design? Well, a device which basically just sends the signal to the TV to change its state, whether that be the power or the channel or the volume. Everything is just some sort of signal to change the state of the TV or other plants that it's sending the signal to."
+clips/test/ES2004b_C_0020.wav,"Um, so I decided I'd have a look at what th other people have designed and try and take some inspiration from that. But uh although we will want to be taking",So I decided I'd have a look at what other people have designed and try and take some inspiration from that. But although we will want to be taking
+clips/test/ES2004b_C_0021.wav,"ideas from other people, we wanna make sure that our design stands out and I thought that was something that well it wasn't really my area because",ideas from other people we want to make sure that our design stands out and I thought that was something that well it wasn't really my area because
+clips/test/ES2004b_C_0022.wav,"And so this is what I had as the basic idea of what we wanna do. It's not a proper circuit, I'm not sure if it'd work or not, I'm not even confident that those are the real um the real way you'd wire it up but anyway, we've just got the the power going to the infrared bulb with the chip and the uh U_I_ interface um","And so this is what I had as the basic idea of what we want to do. It's not a proper circuit. I'm not sure if it'll work or not. I'm not even confident that those are the real way you'd wire it up. But anyway, we've just got the power going to the infrared bulb with the chip and the UI interface."
+clips/test/ES2004b_C_0023.wav,"which would basically, when you when you pressed anything it would the chip would convert it into some form of I_R_ data which could be decoded by the T_V_ receiver, which obviously means that we're gonna have to conform to whatever","which would basically, when you pressed anything, the chip would convert it into some form via data which could be decoded by the TV receiver. Which obviously means that we are going to have to conform to whatever"
+clips/test/ES2004b_C_0024.wav,Ooh.,Mm-hmm.
+clips/test/ES2004b_A_0025.wav,further.,Still further.
+clips/test/ES2004b_A_0026.wav,Oops.,Thank you.
+clips/test/ES2004b_A_0027.wav,"Why's it not working? F_ eight, right?","What was it looking? A fade, right?"
+clips/test/ES2004b_A_0028.wav,"um, I haven't had some marketing data and basically every product is marketable. So purpose, as William already said, I would put it to simplify the interaction with T_V_ to make make it as simple as possible. And to summarise I I would say it's it should be user-friendly by being easy to use,","I haven't had some marketing data and basically every product is market driven. So purpose as William already said, I would put it to simplify the interaction with TV to make it as simple as possible. And to summarize, I would say it should be user friendly by being easy to use."
+clips/test/ES2004b_A_0029.wav,rather than having a lot of complex button because you can have an engineering maybe having hundred buttons and maybe having uh a remote control which has the main features,"rather than having a lot of complex buttons because you can have an engineering driven, maybe having 100 buttons and maybe having a remote control which has the main features."
+clips/test/ES2004b_A_0030.wav,like volume control or channel ch changing the channel or whatever.,like volume control or changing the channel or whatever
+clips/test/ES2004b_A_0031.wav,"Um,",Um...
+clips/test/ES2004b_A_0032.wav,"that's so this is if you ask me personally, I would make uh","That's so this is if you ask me personally, I would make a"
+clips/test/ES2004b_A_0033.wav,user-friendly design.,user-friendly design.
+clips/test/ES2004b_B_0034.wav,"Ooh, it's vibrating, that's strange.",Thank you.
+clips/test/ES2004b_B_0035.wav,"Oh, God.",Go.
+clips/test/ES2004b_C_0036.wav,There we go.,There we go.
+clips/test/ES2004b_D_0037.wav,Is that okay?,Is that okay?
+clips/test/ES2004b_A_0038.wav,Yeah I think you can pull it out now.,"Yeah, you can pull it out now."
+clips/test/ES2004b_D_0039.wav,"Our findings, lots of findings, I've just summarised some of them here. The overall thing which I've I've got at the top there in italics is that users dislike the look and feel of current remote controls, so it has obvious design implications there. Um, we found that seventy five percent of users find most remote controls ugly.","Our findings, lots of findings, I've just summarized some of them here. The overall thing which I've got at the top there in italics is that users dislike the look and feel of current remote controls. It has obvious design implications there. We found that 75% of users find most remote controls ugly."
+clips/test/ES2004b_D_0040.wav,"Um, fifty percent of users only use ten percent of the buttons, so again a big design issue there. Um and possibly we can also cut back on cost if we don't have so many functions actually on the remote control. Um","50% of users only use 10% of the buttons. So again, a big design issue there. And possibly we can also cut back on cost if we don't have so many functions actually on the remote control."
+clips/test/ES2004b_D_0041.wav,"the biggest frustrations that people found with regard to personal preferences were um something that you you mentioned earlier, uh remote controls are often lost in the room, it's a slipping down the back of the sofa type of thing, uh fifty percent were were particularly frustrated by that. Uh thirty four percent of people take said they take too much time to learn to use and I think that ties in with the um the previous finding of people only using ten percent of the buttons, they just can't be bothered to learn about the other functions.",The biggest frustrations that people found with regard to personal preferences were something that you mentioned earlier. Remote controls are often lost in the room. It's the slipping down the back of the sofa type of thing. 50% were particularly frustrated by that. 34% of people said they take too much time to learn to use. And I think that ties in with the previous finding of people only using 10% of the buttons. They just can't be bothered to learn about the other functions.
+clips/test/ES2004b_B_0042.wav,"we have new project requirements, um",We have new project requirements.
+clips/test/ES2004b_B_0043.wav,"fashionable, trendy, I mean what you were talking about with the marketing.","fashionable, trendy, I mean what you're talking about with the marketing."
+clips/test/ES2004b_B_0044.wav,"Um, people paying more for it to look good.",people paying more for it to look good.
+clips/test/ES2004b_B_0045.wav,Mm-hmm.,Thank you.
+clips/test/ES2004b_A_0046.wav,So,So.
+clips/test/ES2004b_D_0047.wav,"you know focus on where the idea will be taken up, first it's most likely to be taken up first of all where the main purchasing power is coming from for a product like this.",focus on where the idea will be taken up first is most likely to be taken up first of all where the main purchasing power is coming from for a product like this.
+clips/test/ES2004b_B_0048.wav,So the rechargeable which would be your,So the recharge for which should be your
+clips/test/ES2004b_B_0049.wav,Um,Um...
+clips/test/ES2004b_A_0050.wav,G uh so what happens is you don't have to press your thumb too down like.,So what happens is you don't have to press your thumb too down like.
+clips/test/ES2004b_B_0051.wav,Okay.,Okay.
+clips/test/ES2004b_B_0052.wav,"um obviously into the design, while also making it quite different from anything else that's there.",obviously into the design while also making it quite different from anything else that's there.
+clips/test/ES2004b_B_0053.wav,"Learning how to use it should be as simple as possible. But there aren't gonna be that func that many functions incorporated into it so it should be fine and the I the instruction manual, I don't know if we deal with that, um.","learning how to use it should be as simple as possible. There aren't going to be that many functions incorporated into it, so it should be fine. And the instruction manual. I don't know if we deal with that."
+clips/test/ES2004b_B_0054.wav,I think,I think...
+clips/test/ES2004b_B_0055.wav,"I think you might get guidance, but um",I think you might get guidance but
+clips/test/ES2004b_B_0056.wav,I th,I think
+clips/test/ES2004b_A_0057.wav,get back to,get back to you.
+clips/test/ES2004b_B_0058.wav,"Right, okay.",Okay.
+clips/test/ES2004b_B_0059.wav,"I think you can email me, if there's any more questions.",I think you can email me if there's any more questions.
+clips/test/ES2004b_B_0060.wav,Um and I'll be able to not answer them.,I'm going to go to the next one.
+clips/test/ES2004c_B_0000.wav,I'll wait until you're all um hooked up.,I'll wait until your own time.
+clips/test/ES2004c_D_0001.wav,Oh good grief.,"Oh, good grief."
+clips/test/ES2004c_D_0002.wav,'Kay.,Okay.
+clips/test/ES2004c_B_0003.wav,Okay.,Okay.
+clips/test/ES2004c_D_0004.wav,Oh.,Oh.
+clips/test/ES2004c_B_0005.wav,Okay.,Okay.
+clips/test/ES2004c_A_0006.wav,Mm.,Hmm.
+clips/test/ES2004c_D_0007.wav,Mm-hmm.,Thank you.
+clips/test/ES2004c_B_0008.wav,So I think we've touched on a few things,So I think we've touched on a few things.
+clips/test/ES2004c_B_0009.wav,"to do with that already, but we'll just go over it.",to that already but we'll just go over it.
+clips/test/ES2004c_B_0010.wav,Um,Um...
+clips/test/ES2004c_B_0011.wav,"the minutes from the last time. Um we had a couple of um changes in our plans in that we couldn't use teletext, it wasn't gonna be a control for everything um and that we had to incorporate the image of the company into it somehow. Um","The minutes from last time, we had a couple of changes in our plans in that we couldn't use teletext, it wasn't going to be a control for everything, and that we had to incorporate the image of the company into it somehow."
+clips/test/ES2004c_B_0012.wav,"we have decided on a leaving out the voice recognition, we've decided on there being a flip design and um a different shape from what's normal. We were thinking a shell, but something along those lines, just a different shape from what's normal, um.","We have decided on leaving out the voice recognition. We've decided on there being a flip design and a different shape from what's normal. We were thinking a shell, but something along those lines is just a different shape from what's normal."
+clips/test/ES2004c_B_0013.wav,You were going to look into the rechargeable batteries,you were going to look into the rechargeable batteries?
+clips/test/ES2004c_C_0014.wav,Yeah.,Yep.
+clips/test/ES2004c_D_0015.wav,Thank you.,Thank you.
+clips/test/ES2004c_D_0016.wav,There we go. Okay um so we decided on our market and so this feedback from the marketing department is really about trend watching. Um,"Okay, so we decided on our market and so this feedback from the marketing department is really about trend watching."
+clips/test/ES2004c_D_0017.wav,the methods we used to decide on uh,The methods we use to decide on
+clips/test/ES2004c_D_0018.wav,"Uh so the general findings from that was uh in the market trends the most important aspect for remote controls were people want a fancy look and feel, rather than the the current functional look and feel of remote controls. They also also want a remote control to be technologically innovative,","So the general findings from that was in the market trends, the most important aspects for remote controls were people want a fancy look and feel rather than the current functional look and feel of remote controls. They also want a remote control to be technologically innovative"
+clips/test/ES2004c_D_0019.wav,"and of course, as we predicted, that it should be easy to use. Now I should point out that the first of those findings, fancy look and feel, is the most important, is twice as important as the second, technologically innovative, which is in turn twice as important as being easy to use.","and of course as we predicted that it should be easy to use. Now I should point out that the first of those findings, fancy look and feel, is the most important, it's twice as important as the second, technologically innovative, which is in turn twice as important as being easy to use."
+clips/test/ES2004c_A_0020.wav,Yep.,Thank you.
+clips/test/ES2004c_B_0021.wav,"Um, yes, thank you.","Yes, thank you."
+clips/test/ES2004c_B_0022.wav,I hate those little things,I hate those little things.
+clips/test/ES2004c_C_0023.wav,Yeah.,Yeah.
+clips/test/ES2004c_C_0024.wav,"'Kay,",okay
+clips/test/ES2004c_C_0025.wav,"Into the method. The the main idea of the whole thing is just so you sh you just press buttons and it should activate things on the T_V_ and we discussed last meeting that it should be easy to find. Um also in this study I've looked into the availability of some of the materials, 'cause some of the things that we looked at last time aren't un unfortunately aren't available.","into the method, the main idea of the whole thing is just so you just press buttons and it should activate things on the TV and we discussed last meeting that it should be easy to find. Also in this study I've looked into the availability of some of the materials because some of the things that we looked at last time unfortunately aren't available."
+clips/test/ES2004c_B_0026.wav,'Kay.,Okay.
+clips/test/ES2004c_C_0027.wav,Yeah the the s if you if you had something du uh using the standard,"Yeah, if you had something using the standard"
+clips/test/ES2004c_A_0028.wav,Okay.,Okay.
+clips/test/ES2004c_B_0029.wav,"because,",because
+clips/test/ES2004c_B_0030.wav,the eternal battle for control of the controls.,the eternal battle for control of the controller.
+clips/test/ES2004c_B_0031.wav,Okay.,Okay.
+clips/test/ES2004c_C_0032.wav,that they've they've put across,that they've put across.
+clips/test/ES2004c_C_0033.wav,"quite um there's quite a few design restrictions that they've got on the shape of the case. If you go for titanium they can only do a standard box shape, whereas if you come to plastic they can they can be a little more they can they can do sort of curved shapes. But whether whether or not because we'd have it in two separate units","There's quite a few design restrictions that they've got on the shape of the case. If you go for titanium they can only do a standard box shape, whereas if you come to plastic they can do curved shapes. But whether or not, because we'd have it in two separate units,"
+clips/test/ES2004c_C_0034.wav,"over if you had them close enough, that would be one option. Um the second option th they offer rubber buttons, but I thought that an L_C_D_ type of screen 'cause one they're incredibly thin um and don't take up much space, two they you can have them in a sort of array and you can arrange the buttons on the screen in a sort of set thing and you could have them like a touch",over if you have them close enough that would be one option. The second option they offer rubber buttons but I thought that an LCD type of screen because one they're incredibly thin and don't take up much space. Two you can have them in a sort of array and you could arrange the buttons on the screen in a sort of set thing and you could have them like a touch
+clips/test/ES2004c_C_0035.wav,Uh what what,"Oh, what?"
+clips/test/ES2004c_C_0036.wav,With,with
+clips/test/ES2004c_D_0037.wav,And they kind of respond to the turn of your body. Is it possible that when we open our flip-top shell it's a little compact mirror and when you press a button it then goes onto the phone display th uh the remote control display thing.,"and they kind of respond to the turn of your body. Is it possible that when we open our flip-top shell, it's a little compact mirror, and when you press a button, it then goes on to the phone display, or the remote control display thing?"
+clips/test/ES2004c_D_0038.wav,They don't look at themselves?,They don't look at themselves.
+clips/test/ES2004c_D_0039.wav,Just a thought.,Just a thought.
+clips/test/ES2004c_A_0040.wav,"Like, some some people have a",Like some people have a
+clips/test/ES2004c_A_0041.wav,Here you see this? This is on a I I,Here you see this this is on I
+clips/test/ES2004c_A_0042.wav,"I found th that uh only common feature is the ch uh channel control and uh volume control, rest other buttons, they are in a very disorganized and they are not consistent th with other models and all.","I found that the only common feature is the channel control and the volume control. Rest other buttons, they are in a very disorganized and they are not consistent with other models and all."
+clips/test/ES2004c_B_0043.wav,Okay.,Okay.
+clips/test/ES2004c_A_0044.wav,So basically not point or click,So basically a person you not point or click or
+clips/test/ES2004c_A_0045.wav,"So we are having a combination of boards, so f on the s simpler board, on the top we have this button, rubber buttons, to keep frequently changing the channels.","So we are having a combination of both. So on the simpler board on the top, we have this button, rubber buttons to keep frequently changing the channels."
+clips/test/ES2004c_B_0046.wav,Can we swap that round so th that the ones that we use all the time are on the bottom part?,Can we swap that round so that the ones that we use all the time are on the bottom part?
+clips/test/ES2004c_B_0047.wav,'Cause if you're thinking about holding it,If you're thinking about holding it.
+clips/test/ES2004c_A_0048.wav,So the findings are too many cluttered buttons.,So the findings are too many cluttered buttons.
+clips/test/ES2004c_A_0049.wav,"Repetition of certain but buttons which I already explained, example the volume and channel control buttons. All are confusing and in inconsistent. Okay we had a latest finding of voice recognition, there was a mail",Repetition of certain patterns which I already explained example the volume and channel control buttons All are confusing and inconsistent. Okay. We had a latest finding of voice recognition. There was a mail
+clips/test/ES2004c_A_0050.wav,"tomato red or whatever and second thing is cer certain standard buttons we should have, like for example, i if you see the previous slide uh","Tomato red or whatever. And second thing is certain standard buttons we should have. For example, if you see the previous slide,"
+clips/test/ES2004c_C_0051.wav,"Well, yeah we","Well, yeah."
+clips/test/ES2004c_A_0052.wav,This,This.
+clips/test/ES2004c_A_0053.wav,and,and
+clips/test/ES2004c_A_0054.wav,voice recognition.,Voice recognition.
+clips/test/ES2004c_B_0055.wav,Okay.,Okay.
+clips/test/ES2004c_B_0056.wav,Right. Okay. Um,"Right, okay."
+clips/test/ES2004c_B_0057.wav,"I'm not sure how long we've got left, but we need to make a decision about um",I'm not sure how long we've got left but we need to make a decision about
+clips/test/ES2004c_B_0058.wav,the things we've discussed.,the things we've discussed.
+clips/test/ES2004c_B_0059.wav,"So, we agree on",So we agree on
+clips/test/ES2004c_B_0060.wav,Do we agree on the battery?,Do we agree on the battery?
+clips/test/ES2004c_C_0061.wav,Yeah.,Yeah.
+clips/test/ES2004c_B_0062.wav,"Um, okay so we've got battery. The inside components is pretty standardised across the board isn't it?","Okay, so we've got battery. The inside component is pretty standardized across the board, isn't it?"
+clips/test/ES2004c_B_0063.wav,The buttons what did you give us as our,"The buttons. What did you give us, Azo?"
+clips/test/ES2004c_C_0064.wav,"On the bottom we were gonna have the rubber, the rubber ones, the anti-R_S_I_ ones.","On the bottom we're going to have the rubber ones, the anti RSI ones."
+clips/test/ES2004c_B_0065.wav,"Okay, okay.",Okay. Okay.
+clips/test/ES2004c_D_0066.wav,And incorporating the company logo?,and incorporating the company logo.
+clips/test/ES2004c_A_0067.wav,Yep.,Yep.
+clips/test/ES2004c_B_0068.wav,Have you,Have you...
+clips/test/ES2004c_A_0069.wav,"Uh sorry I didn't mention this, but we'll be incorporating in the design.",Sorry I didn't mention that but we'll be incorporating in the design
+clips/test/ES2004c_A_0070.wav,Fine.,Whoa.
+clips/test/ES2004c_B_0071.wav,It's either that or,"You see the zap, or?"
+clips/test/ES2004c_B_0072.wav,Is everyone happy?,Is everyone happy?
+clips/test/ES2004c_B_0073.wav,Okay.,Okay.
+clips/test/ES2004d_B_0000.wav,If you leave them on the whole time you get to look like a noodle the whole time.,"If you leave them on the whole time, you get to look like a noodle the whole time."
+clips/test/ES2004d_A_0001.wav,Hmm.,Hmm
+clips/test/ES2004d_D_0002.wav,Is that someone's?,Is that someone's?
+clips/test/ES2004d_B_0003.wav,Is that.,Is that?
+clips/test/ES2004d_A_0004.wav,Thank you.,Thank you.
+clips/test/ES2004d_B_0005.wav,"three, apparently.",to be apparently.
+clips/test/ES2004d_A_0006.wav,Hmm. Hmm.,Thank you.
+clips/test/ES2004d_A_0007.wav,"Yep, me too.",Yep.
+clips/test/ES2004d_B_0008.wav,"I presume we're good to go. Okay, um",Okay.
+clips/test/ES2004d_B_0009.wav,"minutes um we decided to use a kinetic charger,",minutes. We decided to use a kinetic charger.
+clips/test/ES2004d_A_0010.wav,Mm-hmm.,Mm-hmm.
+clips/test/ES2004d_B_0011.wav,"standard chip, um 'cause it can come in various different sizes, it wasn't uh",standard chip because it can come in various different sizes.
+clips/test/ES2004d_B_0012.wav,Prototype presentation.,prototype presentation.
+clips/test/ES2004d_C_0013.wav,Thank you.,Thank you.
+clips/test/ES2004d_A_0014.wav,"Oh, where are the hinges?","Oh, where are the hinges?"
+clips/test/ES2004d_C_0015.wav,"it'll shout back, I'm here, or something.","It'll shout back, I'm here or something."
+clips/test/ES2004d_C_0016.wav,"uh logo on it, or something inset, or maybe an engraving of the logo on the top.",logo on it or something insert or maybe an engraving of the logo on the top.
+clips/test/ES2004d_D_0017.wav,Certainly.,Certainly.
+clips/test/ES2004d_A_0018.wav,Evaluation.,evaluation.
+clips/test/ES2004d_A_0019.wav,Mm um I I think this is chip.,I think this is a good shape.
+clips/test/ES2004d_D_0020.wav,Criteria,criteria.
+clips/test/ES2004d_D_0021.wav,and rating.,and rating.
+clips/test/ES2004d_D_0022.wav,"Okay. Criteria A_, the fancy look and feel. How do we feel about this prototype model relating to fancy it is a fancy look and feel. One is true, seven is false. My own rating for that would be a two.","Okay, criteria A, the fancy look and feel. How do we feel about this prototype model relating to fancy, is a fancy look and feel? One is true, seven is false. My own rating for that would be a two."
+clips/test/ES2004d_D_0023.wav,One is true and seven is false.,One is true and seven is false.
+clips/test/ES2004d_B_0024.wav,I would agree.,I would agree.
+clips/test/ES2004d_B_0025.wav,I would say two.,as it.
+clips/test/ES2004d_D_0026.wav,Two.,to
+clips/test/ES2004d_A_0027.wav,I think yeah.,Thank you.
+clips/test/ES2004d_D_0028.wav,"Two point seven five, there we go. Okay, criteria B_, criterion B_, technologically innovative.","2.75, there we go. Okay, criteria B, criteria on B, technologically innovative."
+clips/test/ES2004d_D_0029.wav,I would give that a three.,I would give that a 3.
+clips/test/ES2004d_B_0030.wav,A two.,A 2.
+clips/test/ES2004d_A_0031.wav,"Oh sorry, I I got it wrong. The first one rating, I'm sorry. Can you just make it two?",Oh sorry I got it wrong. The first phone rating I'm sorry. Can you just make it 2?
+clips/test/ES2004d_A_0032.wav,Uh in,in EE
+clips/test/ES2004d_D_0033.wav,"So, I'll work out the average for that again at the end. It's a very slightly altered",So I'll work out the average for that again at the end. It's a very slightly altered.
+clips/test/ES2004d_D_0034.wav,"Okay, ease of use. Easy to use?","Okay, ease of use, easy to use."
+clips/test/ES2004d_D_0035.wav,"Based on what you've said there, I would say a one, true.","Based on what you've said there, I would say a one. True."
+clips/test/ES2004d_C_0036.wav,Yeah.,Yeah.
+clips/test/ES2004d_D_0037.wav,Twenty one is that twenty one? So that's four point two five.,"21, so that's 4.25."
+clips/test/ES2004d_C_0038.wav,Yep.,Yeah.
+clips/test/ES2004d_D_0039.wav,"That sounds good then. I'd go for a I ca we can adjust the volume on that, just as we could volume on T_V_.","That sounds good then. I'd go for, we can adjust the volume on that just as we could volume on TV."
+clips/test/ES2004d_B_0040.wav,I don't think so.,I don't think so.
+clips/test/ES2004d_D_0041.wav,sum up?,sum up.
+clips/test/ES2004d_A_0042.wav,You want me to b unplug that?,You want me to unplug that?
+clips/test/ES2004d_A_0043.wav,That's all. Yes.,That's all you do.
+clips/test/ES2004d_B_0044.wav,Thanks.,Thanks.
+clips/test/ES2004d_B_0045.wav,Right.,Right.
+clips/test/ES2004d_A_0046.wav,Okay.,Okay.
+clips/test/ES2004d_B_0047.wav,Now I presume,Now I presume...
+clips/test/ES2004d_B_0048.wav,"that the screen will go blank,",that scream will go blind.
+clips/test/ES2004d_B_0049.wav,that um,that
+clips/test/ES2004d_B_0050.wav,Okay. We just type numbers into this and we come out with the final value. So are we still on for kinetic?,"Okay, we just type numbers into this and we come out with the final value. So are we still on for kinetic?"
+clips/test/ES2004d_B_0051.wav,"Right, what's happening with the electronics?","Right, what's happening with the electronics?"
+clips/test/ES2004d_C_0052.wav,"Yeah, it's you you've put in three for the number of kinetic cells, there should just be one.","Yeah, it's... you've put in 3 for the number of kinetic cells, this should just be 1."
+clips/test/ES2004d_B_0053.wav,Thanks.,Thanks.
+clips/test/ES2004d_B_0054.wav,One chip.,one chip.
+clips/test/ES2004d_A_0055.wav,"Yeah, because there are","Yeah, because there are."
+clips/test/ES2004d_A_0056.wav,"I think it allows the point five, yeah. We can use that.",I think it allows 0.5 here. We can use that.
+clips/test/ES2004d_A_0057.wav,a very low quantity of rubber compared to plastic.,a very low quantity of rubber compared to plastic.
+clips/test/ES2004d_B_0058.wav,"See, it says case material.","See, it says case material."
+clips/test/ES2004d_D_0059.wav,Mm-hmm.,Mm-hmm.
+clips/test/ES2004d_D_0060.wav,"But it is gonna be part of the total cost, and there's nowhere else we can we can put that in, is there? There's nowhere else we can code for the the rubber used in the casing. So do we not have to account for it in the cost somewhere there?",but it's going to be part of the total cost of nowhere else we can we can put that in this there is nowhere else we can go to the the rubber used in the case so we don't have to come from the cost somewhere there
+clips/test/ES2004d_B_0061.wav,"No, we don't step on anyone's toes. Okay, special colour, do we need that?","We don't step on anyone's toes. Okay, special color, do we need that?"
+clips/test/ES2004d_B_0062.wav,Interface.,interface.
+clips/test/ES2004d_A_0063.wav,Push-button.,push button.
+clips/test/ES2004d_A_0064.wav,One.,one
+clips/test/ES2004d_D_0065.wav,S,you
+clips/test/ES2004d_A_0066.wav,I think we could change the battery also. Instead of going for kinetic how about going for a standard battery.,I think we could change the battery also instead of going for kinetic how about going for a standard battery
+clips/test/ES2004d_A_0067.wav,"Uncurved, flat.",Uncode flat.
+clips/test/ES2004d_B_0068.wav,Um,Um
+clips/test/ES2004d_A_0069.wav,Where's that special form?,What is that special form?
+clips/test/ES2004d_B_0070.wav,Um,Um...
+clips/test/ES2004d_B_0071.wav,"Okay, we can","Okay, we can..."
+clips/test/ES2004d_D_0072.wav,Or point zero one of a Euro? Which is less than ten P_.,"0.01 of a euro, which is less than 10 people."
+clips/test/ES2004d_A_0073.wav,I think it is the first one.,I think it was the first one.
+clips/test/ES2004d_D_0074.wav,That's today's,That's today's.
+clips/test/ES2004d_D_0075.wav,"kick off meeting,.","Okay, meeting now, yeah."
+clips/test/ES2004d_B_0076.wav,Twelve point five.,12.5.
+clips/test/ES2004d_B_0077.wav,"Well done, people.","Well done, people."
+clips/test/ES2004d_D_0078.wav,So we're okay.,So we're okay.
+clips/test/ES2004d_A_0079.wav,Seems fine.,Seems fine
+clips/test/ES2004d_B_0080.wav,Okay. Product evaluation.,"Okay, project evaluation."
+clips/test/ES2004d_B_0081.wav,I presume we discussed leadership and teamwork.,I presume we discuss leadership and teamwork?
+clips/test/ES2004d_A_0082.wav,Mm-hmm.,you
+clips/test/ES2004d_A_0083.wav,"Yeah, I think there was uh very constructive feedback by everybody. It's not like people trying to cut each other. There is more of uh true cohesive teamwork. We came to a very predic creative design, yeah.","Yeah, I think it is a very constructive feedback by everybody. It's not like people trying to cut each other. It is more of a through cohesive teamwork. We came to a very pretty creative design here."
+clips/test/ES2004d_A_0084.wav,"Yeah, and uh",And...
+clips/test/ES2004d_A_0085.wav,"Yeah, I think. And Sarah, you coordinated the work very well.","Yeah, I think. And Sara, you coordinated the work very well."
+clips/test/ES2004d_B_0086.wav,teamwork. Well you two created that wonderful specimen of a Play-Doh model.,Teamwork while you two created that wonderful specimen of a play-doh model
+clips/test/ES2004d_C_0087.wav,Yeah.,Yeah.
+clips/test/ES2004d_D_0088.wav,"Could it've been better, was it adequate?",Could it have been better? Was it adequate?
+clips/test/ES2004d_C_0089.wav,"Yeah, I think I think we probably woulda used the outer email system more, had we actually","Yeah, I think we probably would have used the actual email system more had we actually"
+clips/test/ES2004d_B_0090.wav,Um like the whole picture of the thing.,like the whole picture of the thing.
+clips/test/ES2004d_A_0091.wav,I never thought of a remote control with a flip top.,I never thought of a remote controller with a flip top.
+clips/test/ES2004d_C_0092.wav,Yeah.,Yeah.
+clips/test/ES2004d_B_0093.wav,In closing,in closing.
+clips/test/ES2004d_B_0094.wav,"There we go. Um our costs are below budget with recommendations that they the budget be increased, but I think I don't know, d what do you think? Do you think that's takes into account um","Our costs are below budget with recommendations that the budget be increased. But I think, I don't know, what do you think? Do you think that takes into account"
+clips/test/ES2004d_B_0095.wav,overheads,overheads.
+clips/test/ES2004d_B_0096.wav,Either that or we'll be dancing on the desks.,I'm glad I will be dancing on the dance.
+clips/test/ES2004d_C_0097.wav,Okay. Is that it then?,"Okay, is that it then?"
+clips/test/ES2004d_B_0098.wav,"Um yeah, just the last, I think.","Um, yeah, just the last, I think."
+clips/test/ES2004d_B_0099.wav,last thingy.,Last thingy.
+clips/test/ES2004d_D_0100.wav,Questionnaire done.,Question here done.
+clips/test/ES2004d_C_0101.wav,thing?,thing.
+clips/test/ES2004d_A_0102.wav,Yeah.,Yeah.
+clips/test/ES2004d_C_0103.wav,Mm.,you
+clips/test/ES2004d_B_0104.wav,I just got con,I just got confused.
+clips/test/ES2014a_A_0000.wav,"Right, so","Right, so."
+clips/test/ES2014a_A_0001.wav,"Right, so agenda of the first meeting. Where we uh","Right, so agenda of the first meeting."
+clips/test/ES2014a_D_0002.wav,I'm Robin. I'm the Marketing Manager.,"I'm Robin, I'm the marketing manager."
+clips/test/ES2014a_C_0003.wav,I'm Louisa. I'm the User Interface Designer.,"I'm Louisa, I'm the user interface designer."
+clips/test/ES2014a_B_0004.wav,I'm Nick. I am the Industrial Designer.,"I'm Nick, I'm the industrial designer."
+clips/test/ES2014a_A_0005.wav,"And I'm Alastair and I'm the project leader. Alright okay, so tool training. Um.","and I'm Anastar, and I'm the project leader. All right, okay, so two training."
+clips/test/ES2014a_A_0006.wav,Project plan. So does anyone have any uh thoughts,project plan. So does anyone have any thoughts?
+clips/test/ES2014a_A_0007.wav,Neither am I.,Never am I for being...
+clips/test/ES2014a_A_0008.wav,"Oh I see, so we shouldn't really be","Oh, I see. So we shouldn't really be..."
+clips/test/ES2014a_A_0009.wav,"Oh right okay, so. So we have the project team, which is to um basically to come up with a new r remote control device. Uh we have uh the starting base was the original which has been in existence now for a period of time. And uh our idea is to uh","All right, okay, so we have the project team which is basically to come up with a new remote control device. We have, the starting base was the original, which has been in existence now for a period of time. And our idea is to,"
+clips/test/ES2014a_A_0010.wav,"the functional design, the conceptional design, and the detailed design. So um","the functional design, the conceptual design and the detailed design."
+clips/test/ES2014a_A_0011.wav,this device. And uh having uh meetings so that we can uh during the course of the day um come up with a,this device and having meetings so that we can during the course of today come up with
+clips/test/ES2014a_A_0012.wav,better better inst implement than we had before. And therefore um have a successful uh conclusion to the day. Um,"better implement than we had before, and therefore have a successful conclusion to the D."
+clips/test/ES2014a_C_0013.wav,Um.,Um...
+clips/test/ES2014a_C_0014.wav,Okay. I think that I would have to say that my favourite animal is the cat.,I think that I would have to see that my favourite animal is the cat.
+clips/test/ES2014a_C_0015.wav,Little smiley cat there.,Little smiley cat there.
+clips/test/ES2014a_C_0016.wav,Um and this would be,And this would be...
+clips/test/ES2014a_C_0017.wav,"because they're very independent, uh they're very intelligent, compared to dogs maybe. Um and they can be very very affectionate. Some people don't think so but I know very affectionate cats. Um.","because they're very independent, they're very intelligent compared to dogs maybe. And they can be very, very affectionate. Some people don't think so, but I know very affectionate cats."
+clips/test/ES2014a_C_0018.wav,Um and they can look after themselves.,and they can look after themselves.
+clips/test/ES2014a_B_0019.wav,Um and I like my animal that looks nothing like a bear because um,"and I like my animal littles, nothing like a bear because"
+clips/test/ES2014a_B_0020.wav,I dunno maybe because there's so many cartoon characters made up after the bear like the jungle book characters and stuff like that. Great.,"As no, maybe because there's so many cartoon characters made up out of the bed, like the jungle blue characters and stuff like that."
+clips/test/ES2014a_D_0021.wav,Right.,Right.
+clips/test/ES2014a_D_0022.wav,"Hello. Um I'm gonna go for the dog, and I'm gonna draw one badly as well. Uh.","Hello, I'm going to go for the dog. I'm going to draw one badly as well."
+clips/test/ES2014a_D_0023.wav,looks like it's going to be a dachshund or something.,It looks like it's going to be a tax or something.
+clips/test/ES2014a_C_0024.wav,That's quite good.,That's quite good.
+clips/test/ES2014a_D_0025.wav,"Right. There's my dog. Um I like dogs because they're very loyal. And they're always happy, so whenever whenever you're feeling sort of a bit a bit down or tired, they're always coming up and they're always um quite excited. So um you can always have a lot of fun with a dog. And they're also good for exercise as well. You can sorta get out and they they sorta never get tired. And and when they're tired they're quite cute as well, so.","Right, there's my dog. I like dogs because they're very loyal. And they're always happy. So whenever you're feeling a bit down or tired, they're always coming up and they're always quite excited. So you can always have a lot of fun with the dog. And they're also good for exercise as well. You can sort of get out and they'll never get tired. And when they're tired, they're quite cute as well."
+clips/test/ES2014a_D_0026.wav,"Okay, that's why I like dogs.","Okay, that's why I like books."
+clips/test/ES2014a_A_0027.wav,"Right, um. Well I've not actually had too many pets uh over my uh time 'cause to be honest with you uh","Well, I've not actually had too many pets over my time, because to be honest with you,"
+clips/test/ES2014a_A_0028.wav,I'm not too keen on them anyway. Not to worry. So what my daughters have got at the moment is they've got uh a few fish and so hopefully um won't prove too difficult to draw. Uh,"Well, right, I'm not too keen on them anyway, not to worry. So what my daughters have got at the moment is they've got a few fish. And so hopefully, it won't prove too difficult to draw."
+clips/test/ES2014a_A_0029.wav,"Okay, uh if we're still all with us. Right okay, so.","Okay, we're still all with us. Right, okay, so..."
+clips/test/ES2014a_A_0030.wav,Work has been done on uh,work has been done on
+clips/test/ES2014a_A_0031.wav,from that to give you your profit margin per unit.,from that to give you your profit margin per unit.
+clips/test/ES2014a_A_0032.wav,And so depending what the uh the overhead uh costs are will determine uh how many units we're uh looking to sell or projecting to sell at this point in time. So um,"And so depending what the overhead costs are, we'll determine how many units were looking to sell or projecting to sell at this point in time."
+clips/test/ES2014a_B_0033.wav,easy to press buttons. As that is the main function.,"Easy to press, but as I as the main function."
+clips/test/ES2014a_A_0034.wav,and therefore uh won't get damaged too easily. Um we're looking for a device,and therefore won't get damaged too easily. We're looking for a device
+clips/test/ES2014a_A_0035.wav,that is uh What was the other things you said there?,"That is, what was the other thing you said there?"
+clips/test/ES2014a_B_0036.wav,is easy to use and see.,as these use NC.
+clips/test/ES2014a_A_0037.wav,So a device for,So advice for
+clips/test/ES2014a_A_0038.wav,for all remotes.,for all remotes.
+clips/test/ES2014a_D_0039.wav,Mm-hmm.,Mm-hmm.
+clips/test/ES2014a_D_0040.wav,Yeah.,Yeah.
+clips/test/ES2014a_D_0041.wav,I mean,I mean.
+clips/test/ES2014a_B_0042.wav,'Kay.,Okay.
+clips/test/ES2014a_D_0043.wav,Yeah.,Yeah.
+clips/test/ES2014a_A_0044.wav,Right.,Alright.
+clips/test/ES2014a_A_0045.wav,"for I_D_. For U_I_D_ the technical functions design. Marketing, the user requirement specification. Specific instructions will be sent to you by your person by your personal coach. So.","for ID, the UID, the technical functions design, marketing, the user requirements specification, specific instructions sent to you about your person, by your personal coach. So"
+clips/test/ES2014b_A_0000.wav,Right uh.,Right.
+clips/test/ES2014b_A_0001.wav,So um.,So
+clips/test/ES2014b_A_0002.wav,So where's the PowerPoint presentation?,So where's the PowerPoint presentation?
+clips/test/ES2014b_A_0003.wav,Sorry?,Sony.
+clips/test/ES2014b_A_0004.wav,"Microsoft PowerPoint, right.","Microsoft PowerPoint, right."
+clips/test/ES2014b_A_0005.wav,"Right, okay. So.",Right. Okay. So
+clips/test/ES2014b_A_0006.wav,Right.,Right.
+clips/test/ES2014b_A_0007.wav,"Okay, so we've got uh","Okay, so we've got"
+clips/test/ES2014b_A_0008.wav,so we've got new project requirements. Um.,So we've got new project requirements.
+clips/test/ES2014b_A_0009.wav,"So basically we've got three things, and we've got forty minutes in which to uh for this meeting to uh to discuss the various options. Um.","So basically we've got three things. We've got 40 minutes in which to, for this meeting, to discuss the various options."
+clips/test/ES2014b_A_0010.wav,Three presentations.,Three presentations.
+clips/test/ES2014b_B_0011.wav,Control,control
+clips/test/ES2014b_B_0012.wav,Alt function F_ eight.,function
+clips/test/ES2014b_B_0013.wav,Again not doing anything.,"Again, not doing anything."
+clips/test/ES2014b_B_0014.wav,"Okay, that's me.","Okay, let's meet up on this."
+clips/test/ES2014b_B_0015.wav,"Okay, um I have to go again.","Okay, and let's go again"
+clips/test/ES2014b_A_0016.wav,it going?,How's it going?
+clips/test/ES2014b_B_0017.wav,Hopefully that should be it this time.,I hope that should be at this time.
+clips/test/ES2014b_B_0018.wav,"Okay, I think we're there. That's good.","Okay, I think we're there."
+clips/test/ES2014b_B_0019.wav,"Okay, um",Okay.
+clips/test/ES2014b_B_0020.wav,"Okay I'm gonna be looking at the working design. Um of the of the remote control. Um I've just got three sections, first is the research I made on the on the remote control itself um. And then that involves the components required in it and the systems uh design of the actual the actual remote.","I'm going to be looking at the working design of the remote control. I've just got three sections first. There's the research I made on the remote control itself, and then that involves the components required in it and the systems design of the actual remote."
+clips/test/ES2014b_B_0021.wav,"Um so having researched the existing models within the market, um I found my research off the internet. Um I've established what the components required for the remote control to function, actually are. And then also the methods in which these components interact together for the remote to actually do what you want it to do and how it connects with the television. Um the basic components are an energy source which I guess um in most existing models would be a battery supply.","Having researched the existing models within the market, I found my research off the internet. I've established what the components required for the Remote Control to function actually are, and then also the methods in which these components interact together for the remote to actually do what you want it to do and how it connects with the television. The basic components are an energy source, which I guess in most existing models will be a battery supply."
+clips/test/ES2014b_B_0022.wav,"is usually, I've found, an infra-red device which sends a signal to the actual television. Um and the last part is receiver which is important in the system but is not actually part of the remote itself, because that's obviously found in the television.. Um I'm gonna have to actually draw on the board because uh it was a little tricky on PowerPoint to get this working, so.",is usually I found an infrared device which sends a signal to the actual television. And the last part is receiver which is important in the system but it's not actually part of the remote itself because that's obviously found in television. I'm going to have to actually draw on the board because it was a little tricky on PowerPoint to get this working.
+clips/test/ES2014b_B_0023.wav,I'll just go through there.,Let's go see
+clips/test/ES2014b_B_0024.wav,Okay that's great.,"Okay, that's great."
+clips/test/ES2014b_B_0025.wav,"Okay, so we start off with a um battery suppl Uh no, a power supply which we'd probably get it's probably gonna be the battery. Um","We start off with a power supply, which is probably going to be the battery."
+clips/test/ES2014b_B_0026.wav,we then have,We then have
+clips/test/ES2014b_B_0027.wav,"a particular button, which may be that's obviously there's lots and lots of different buttons. Um but this is how the basic system works. Um that sends after you press that that sends the message to","a particular button, which maybe, obviously there are lots and lots of different buttons, but this is how the basic system works. After you press that, it sends a message to"
+clips/test/ES2014b_B_0028.wav,"the chip, which um then sends",the chip which then sends
+clips/test/ES2014b_B_0029.wav,It sort of interprets which button you've pressed and then sends the appropriate message to the sender.,It interprets which button you've pressed and then sends the appropriate message to the sender.
+clips/test/ES2014b_B_0030.wav,Um.,Um...
+clips/test/ES2014b_B_0031.wav,"So that's. That's the remote in itself, that's the components of the remote and how they work together. So this is the uh user","So that's the emotion itself. That's the components of the moment, how to work together. So this is the user."
+clips/test/ES2014b_B_0032.wav,interface.,interface.
+clips/test/ES2014b_B_0033.wav,"Um this is the chip itself, which then, and that's the that's the infra-red",This is the chip itself which then sends the send us the infrared.
+clips/test/ES2014b_B_0034.wav,sender. And then on the separate thing we have on the,And then on the set-put thing we have on there.
+clips/test/ES2014b_B_0035.wav,on the television,on the television.
+clips/test/ES2014b_B_0036.wav,we have a,We have a
+clips/test/ES2014b_B_0037.wav,a receiver.,The receiver.
+clips/test/ES2014b_B_0038.wav,And the sender sends a message to the receiver. 'Kay.,and the sender sends a message to the receiver.
+clips/test/ES2014b_C_0039.wav,Thank you.,Thank you.
+clips/test/ES2014b_C_0040.wav,Did I press function? Yeah.,that press function.
+clips/test/ES2014b_C_0041.wav,"Um so my personal preference would be the right remote. So, it's got nice big buttons, it's got a very limited number of buttons. Um they're nice, kinda clearly labelled. Um I like the use of the kind of um symbols like the triangles and the squares and the arrows as well as the words on the um kind of play functions and all that. So it's very very user friendly, and it's got a little splash of colour. Could maybe do with some more colour. Um.",So my personal preference would be the right remote. So it's got nice big buttons. It's got a very limited number of buttons. The nice kind of clearly labeled. I like the use of the kind of symbols like the triangles and squares and the arrows as well as the words on the end kind of play functions and all that. So it's very user friendly. It's got a little splashy color. Could maybe do with some more color.
+clips/test/ES2014b_A_0042.wav,Yeah.,Yeah.
+clips/test/ES2014b_B_0043.wav,Um.,Um.
+clips/test/ES2014b_C_0044.wav,Mm-hmm.,Mm.
+clips/test/ES2014b_B_0045.wav,"So we get to How many buttons have we got? We've just got ten, eleven twelve th We got fourteen that we need. I guess.",We get the honey buns we go it's got 10 11 12 we got 14 that we need I guess
+clips/test/ES2014b_D_0046.wav,Mm-hmm.,Mm-hmm.
+clips/test/ES2014b_C_0047.wav,Right well that's the end of my presentation.,"Right, well that's the end of my presentation."
+clips/test/ES2014b_D_0048.wav,'Kay.,Okay.
+clips/test/ES2014b_D_0049.wav,I'm gonna pull this off.,Please.
+clips/test/ES2014b_D_0050.wav,I'll give it another go.,Another go.
+clips/test/ES2014b_D_0051.wav,"Yeah, there we go.",There we go.
+clips/test/ES2014b_D_0052.wav,"Right, we've done some research into the functional requirements that people want out of their remote control. And first off we should state that th the remote control's for controlling the T_V_","We've done some research into the functional requirements that people want out of their remote control. First off, we should state that the remote controls for controlling the TV"
+clips/test/ES2014b_D_0053.wav,"and um how do people use it? We asked them sort of which buttons were useful for them. Um how d how does a remote control look and feel for them, and what improvements would would they like to remote control. And we did that by sort of giving them a questionnaire that we'd prepared and asking them to fill in the answers.",And how do people use it? We asked them which buttons were useful for them. How does a remote control look and feel for them? And what improvements would they like to remote control? And we did that by giving them a questionnaire that we prepared and asking them to fill in the answers.
+clips/test/ES2014b_D_0054.wav,And three quarters of them found that remote controls are ugly and that a sort of even higher proportion would spend more for a sort of s uh a fancier remote control,And three quarters of them found that remote controls were ugly and that an even higher proportion would spend more for a fancy remote control.
+clips/test/ES2014b_D_0055.wav,perhaps the ones that are gonna buy buy our new product if we aim it at sort of you know sort of a high-tech design.,perhaps the ones that are going to buy our new products if we aim it at a high-tech design.
+clips/test/ES2014b_D_0056.wav,That that might be the market that we're we're looking for.,That might be the market that we're looking for.
+clips/test/ES2014b_B_0057.wav,No what I maybe think is um,"And what I'm going to think is,"
+clips/test/ES2014b_A_0058.wav,"I know. Um I was gonna say a sharp noise, you know a clapping of hand or whatever.","I know, um, I was gonna say a sharp noise, you know, clapping of hand or whatever."
+clips/test/ES2014b_B_0059.wav,"Perhaps, um.",Perhaps.
+clips/test/ES2014b_D_0060.wav,Yeah.,Yeah.
+clips/test/ES2014b_B_0061.wav,'Kay.,Okay.
+clips/test/ES2014b_A_0062.wav,and how we were planning to proceed so that at the next uh meeting,and how we're planning to proceed at the next meeting.
+clips/test/ES2014b_A_0063.wav,"Right, is there","All right, is there..."
+clips/test/ES2014b_D_0064.wav,So do we need to decide on the functions now? S,So do we need to decide on the functions now?
+clips/test/ES2014b_A_0065.wav,I would guess so.,I would guess so.
+clips/test/ES2014b_D_0066.wav,"I don't think there's anything else on the market that does that, so.",I don't think there's anything else on the market that does that.
+clips/test/ES2014b_C_0067.wav,Yeah.,Yeah.
+clips/test/ES2014b_C_0068.wav,I don't really know about the voice recognition thing.,I don't really know about the voice recognition thing.
+clips/test/ES2014b_A_0069.wav,I w well uh i,I do well.
+clips/test/ES2014b_B_0070.wav,"Okay, ten numbers and then some kind of device to allow uh","Okay, 10 numbers and then some kind of device to allow..."
+clips/test/ES2014b_D_0071.wav,Yeah.,Yeah.
+clips/test/ES2014b_B_0072.wav,Or multiple digits.,Or multiple digits.
+clips/test/ES2014b_D_0073.wav,Yeah.,Yeah.
+clips/test/ES2014b_B_0074.wav,Did we decide anything about um the other functions? As in setting the audio and tuning it and stuff like that? You had an had an idea about the menu?,"Do we decide anything about the other functions, as in setting the audio and tuning it and stuff like that? You had an idea about the menu?"
+clips/test/ES2014b_D_0075.wav,Yeah.,Yeah.
+clips/test/ES2014b_B_0076.wav,So on the,So on the
+clips/test/ES2014b_A_0077.wav,"numbers,",Numbers.
+clips/test/ES2014b_A_0078.wav,Mm.,Hmm
+clips/test/ES2014b_D_0079.wav,Mm-hmm. And probably a power one as well. Dunno.,and probably a power one as well.
+clips/test/ES2014b_C_0080.wav,I know it's probably like um,"I know it's probably like, um..."
+clips/test/ES2014b_B_0081.wav,So we've got ten eleven twelve thirteen fourteen fifteen sixteen there?,"So we've got 10, 11, 12, 13, 14, 15, 16."
+clips/test/ES2014b_C_0082.wav,On mute.,on mute
+clips/test/ES2014b_D_0083.wav,"And a mute, yeah. That's sixteen isn't it, yeah.","That's 16, isn't it?"
+clips/test/ES2014b_B_0084.wav,Is there anything else? Um.,So anything else?
+clips/test/ES2014b_D_0085.wav,"I don't think so, no.","I don't think so, no."
+clips/test/ES2014b_A_0086.wav,"Okay. That's sixteen buttons, you reckon. And then at the back?",okay that's 16 buttons you reckon and then at the back
+clips/test/ES2014b_D_0087.wav,You've got,You've got
+clips/test/ES2014b_D_0088.wav,brightness and contrast.,brightness and contrast.
+clips/test/ES2014b_C_0089.wav,Yeah.,Yeah.
+clips/test/ES2014b_D_0090.wav,And then maybe sort of an enter button for,There may be sort of an enter button for.
+clips/test/ES2014b_D_0091.wav,Yeah.,Yeah.
+clips/test/ES2014b_C_0092.wav,So I think um,I think
+clips/test/ES2014b_C_0093.wav,"there's quite a lot of like Dolby surround studio, surround sort of things.","There's quite a lot of like Dolby surround, pseudo surround sort of things."
+clips/test/ES2014b_B_0094.wav,Well shall we look into that and just get back together.,What should we look into that and then just get back together?
+clips/test/ES2014c_A_0000.wav,Okay.,Okay
+clips/test/ES2014c_A_0001.wav,Right.,Right.
+clips/test/ES2014c_A_0002.wav,"Conceptual design meeting. Right. Okay, so",conceptual design meeting right okay so
+clips/test/ES2014c_A_0003.wav,"Right well um from the last meeting I was trying to send you the minutes, but uh it didn't work out too well, so maybe in sort of um","Right, well, from the last meeting, I was trying to send you the minutes, but it didn't work out too well. So maybe in sort of"
+clips/test/ES2014c_A_0004.wav,"quick summary of the last uh meeting, I can",quick summary of the last meeting.
+clips/test/ES2014c_A_0005.wav,quickly give you,quickly it gives you
+clips/test/ES2014c_A_0006.wav,"what we what we had. Uh right, so",what we had. Right. So
+clips/test/ES2014c_A_0007.wav,Wishing I hadn't closed the damn Right so we had the fact that we're gonna have the the logo uh the company logo in its uh colour scheme incorporated onto the the device the remote device. We had uh made our decisions about uh,"Right, so we had the fact that we're going to have the logo, the company logo in its colour scheme, cooperated on to the device, the remote device. We had made our decisions about"
+clips/test/ES2014c_A_0008.wav,made our decisions about uh,decisions about
+clips/test/ES2014c_A_0009.wav,"the device itself, that it was gonna be simple to make it uh",the device itself is going to be simple to make it
+clips/test/ES2014c_A_0010.wav,"enable us to complete the project in time. We're gonna have uh effectively two pages, a front page which had the uh features that the uh the customers most wanted, and then the uh the backup features on the second page so that it could uh",and then we'll just complete the project in time we're going to have effectively two pages the front page which had the features that the customers most wanted and then the the backup features on the second page so that it could
+clips/test/ES2014c_A_0011.wav,"meet the technical requirements. And the customers wouldn't have to look at them too often, only as and when required. So.",meet the technical requirements and the customers will not have to look at them too often only as and when required.
+clips/test/ES2014c_A_0012.wav,So basically what decisions uh have we uh made? Uh have there been any uh changes?,"So basically, what decisions have we made? Have there been any changes?"
+clips/test/ES2014c_B_0013.wav,I see this a little more smoothly than the last one.,See if I make this a little more smoothly in the last one.
+clips/test/ES2014c_B_0014.wav,"Okay right, let's get started. Um","OK, let's get started."
+clips/test/ES2014c_B_0015.wav,basically the uh for the Um I'll back actually.,"Basically, the for the."
+clips/test/ES2014c_B_0016.wav,"um. There's a dynamo. Any of you think of kind of like the the old torches which you wind up um. There's a kinetic option, which if any of you've seen those new watches which you kind of you power up by waving around, um it just requires a small amount of movement which would mean the batteries wouldn't have to be replaced.","There is a Dynamo, if you think of the old torches which you wind up, like an idea. There is a Kinetic option, which is any of you have seen those new watches which you power up by waving around. It just requires a small amount of movement, which would mean the batteries would not have to be replaced."
+clips/test/ES2014c_B_0017.wav,"Um and for the circuit board, again depends on which features we want in the actual in the remote. So if we wanted the scroll wheel and wanted the voice recognition, um then we'd have to get a a more costly circuit board. And that's it.","For the circuit board, it again depends on which features we want in the actual remote. If we wanted the scroll wheel and wanted the voice recognition, then we'd have to get a more costly circuit board. That's it."
+clips/test/ES2014c_D_0018.wav,'Kay.,Okay.
+clips/test/ES2014c_B_0019.wav,Um.,Um...
+clips/test/ES2014c_B_0020.wav,"We could do, yeah. Um yeah we should.","Okay, do you..."
+clips/test/ES2014c_A_0021.wav,Okay.,Okay.
+clips/test/ES2014c_D_0022.wav,"So are we going for the w are we going for the simple one, are we?",Should we go for the simple one?
+clips/test/ES2014c_A_0023.wav,Okay.,Okay.
+clips/test/ES2014c_B_0024.wav,Um yeah I I thought so just for just for ease of not having to replace the batteries.,I thought so just for ease and loving to replace the batteries.
+clips/test/ES2014c_C_0025.wav,"Actually I don't think it really says anything about the cost, but it says that it's already in the coffee machines, so","Actually, I don't think it really says anything about the cost, but it says that it's already in the coffee machines."
+clips/test/ES2014c_C_0026.wav,"Oh, that was quick. Um okay, so very brief presentation, um.","Okay, so very brief presentation."
+clips/test/ES2014c_C_0027.wav,"From looking at the remotes that are out there at the minute, none of them are particularly um sleek and sexy. Um I haven't actually got the examples of the scroll button there, um but there's some curved cases that you can see, uh a range of sizes uh. All of them have a lot of buttons there um they seem to just have the rubber buttons.","from looking at the remotes out there at the minute none of them are particularly sleek and sexy. I haven't actually got the examples of the scroll button there, but there's some curved cases that you can see. Arrange sizes, all of them have quite a lot of buttons here. They seem to just have the rubber buttons"
+clips/test/ES2014c_C_0028.wav,Does that move it?,It's not moving.
+clips/test/ES2014c_A_0029.wav,Sorry?,Sonny?
+clips/test/ES2014c_C_0030.wav,"where it was connected to the remote control functions. And uh it was quite uh a swish model, where it can control uh four devices, T_V_, cable, satellite, video, D_V_D_, audio. Um so that's a bit of competition there. So","where it was connected to the remote control functions and it was quite a swish model where it can control four devices, TV, cable satellite, video, DVD, audio. So that's a bit of competition there."
+clips/test/ES2014c_C_0031.wav,I mean maybe it's better not to try and compete with that sort of thing and just to market it as a completely different um,"I mean, maybe it's better not to try and compete with that sort of thing and just to market it as a completely different"
+clips/test/ES2014c_C_0032.wav,"Yeah. Th there was a specialist type of remote that we could think about, um.","Yeah, there was a specialist type of reward that we could think about."
+clips/test/ES2014c_C_0033.wav,"There was children's remote, where um they just had a very limited range of buttons and they were b uh bright and colourful and um you you could program them so that they could only look at certain channels.",those children's remote where they just had a very limited range of buttons and they were bright and colorful and you could program them so that they could only look at certain channels.
+clips/test/ES2014c_D_0034.wav,Mm-hmm.,Mm-hmm.
+clips/test/ES2014c_D_0035.wav,"Yeah and ours is quite a cheap device, so I don't know how much we'll be able to put into it.","Yeah, and ours is quite a cheap device. I don't know how much we'll be able to put into it."
+clips/test/ES2014c_B_0036.wav,Yeah.,Yeah.
+clips/test/ES2014c_C_0037.wav,Um let's think how they did this.,Let's think how they did this.
+clips/test/ES2014c_C_0038.wav,"Um I think the thing was that if you decide to do this, to have triangular buttons, um somebody might look at this one and say oh well this triangular button is pointing up, and that's the first thing that they see","I think the thing was that if you decide to do this, to have triangular buttons, somebody might look at this one and say, oh, well, this triangular button is pointing up. And that's the first thing that they see."
+clips/test/ES2014c_C_0039.wav,Um and I think that's all I had to say for that.,And I think that's all I have to say for that.
+clips/test/ES2014c_D_0040.wav,Okay.,Okay.
+clips/test/ES2014c_C_0041.wav,Um so what was the decision on the um design of the volume button?,So what was the decision on the design of the volume button?
+clips/test/ES2014c_B_0042.wav,Um,Um...
+clips/test/ES2014c_D_0043.wav,Cool.,Cool.
+clips/test/ES2014c_D_0044.wav,"Right, um I've been looking at some trends",Right. I've been looking at some trends.
+clips/test/ES2014c_D_0045.wav,"And apparently, the fashion trends are that people want sort of clothes and shoes and things with a fruit and vegetables theme. Um but um the feel of the material should be spongy, which is contrary to last year, apparently. I presume it must have been not not spongy last year. So","And apparently the fashion trends are that people want sort of clothes and shoes and things with fruit and vegetables theme. But the field of the material should be spongy, which is contrary to last year, apparently. I presume it must have been not spongy last year. So,"
+clips/test/ES2014c_D_0046.wav,"So maybe we could make the buttons shaped like fruit and veg, or the the buttons could be spongy, uh somehow. Maybe we could make them out of rubber rather than sort of hard plastic. And then sort of even wackier than that, we could maybe have a fruit or vegetable shaped remote, say in the shape of a banana or something like that.","So maybe we could make the buttons shaped like fruit and veg, or the buttons could be spongy somehow. Maybe we could make them out of rubber rather than sort of hard plastic. And then sort of even whackier than that, we could maybe have a fruit or vegetable shaped remote, say, in the shape of a banana or something like that."
+clips/test/ES2014c_D_0047.wav,"Right, so that'll be it. Maybe a banana or courgette or something.","Right, so maybe a banana or a courgette or something."
+clips/test/ES2014c_D_0048.wav,"How how far we actually want to go along and sort of follow the trends, do we think the trends are particularly important for this type of gadget, or or you know, do they not matter that much?",How far we actually want to go along and follow the trends? Do you think the trends are particularly important for this type of gadget? Or do they not matter that much?
+clips/test/ES2014c_C_0049.wav,"I think if you start making the buttons fruit shaped, it might make it more complicated to use.",I think if you start making the buttons fruit shaped it might make it more complicated to use.
+clips/test/ES2014c_D_0050.wav,Mm-hmm.,Yeah.
+clips/test/ES2014c_D_0051.wav,Yeah.,Yeah.
+clips/test/ES2014c_D_0052.wav,Yeah.,Yeah.
+clips/test/ES2014c_B_0053.wav,Um.,Um
+clips/test/ES2014c_B_0054.wav,Which makes sense.,Makes sense.
+clips/test/ES2014c_C_0055.wav,Right.,Right.
+clips/test/ES2014c_B_0056.wav,might be something to consider.,might be something to consider.
+clips/test/ES2014c_D_0057.wav,"Yeah, I mean it's people say that it's the look, they want the fancy looking thing but I'm","Yeah, I mean, people say that it's the look. They want a fancy looking thing, but I'm..."
+clips/test/ES2014c_D_0058.wav,"Yeah. I'm not convinced on whether having changeable covers would be something that people would buy into. I think with the mobiles,","Yeah, I'm not convinced on whether having changeable covers would be something that people buy into. I think with the mobiles."
+clips/test/ES2014c_D_0059.wav,"Well, it was different last year. The trend was different last year apparently. It was not not spongy feel.","Well, it was different last year. The trend was different last year, apparently. It was not a sprugy field."
+clips/test/ES2014c_D_0060.wav,But,But.
+clips/test/ES2014c_D_0061.wav,I don't know whether the trend will change. I don't know whether it's one of those things that,I don't know whether the trend will change. I don't know whether it's from those things that
+clips/test/ES2014c_B_0062.wav,Um.,Um...
+clips/test/ES2014c_C_0063.wav,the remotes that I've got. See how uh,the remotes that I've got. See how I...
+clips/test/ES2014c_C_0064.wav,Let's just get that bigger.,Let's just get a bigger.
+clips/test/ES2014c_D_0065.wav,Rubber buttons and case.,of a buns in case.
+clips/test/ES2014c_D_0066.wav,"Could be a red apple, yeah.",Could be right after.
+clips/test/ES2014c_B_0067.wav,Just working out what we're gonna do for the next time.,Just working out what we're going to do for the next time.
+clips/test/ES2014c_D_0068.wav,Mm-hmm.,Mm-hmm.
+clips/test/ES2014c_B_0069.wav,Um.,Um...
+clips/test/ES2014c_C_0070.wav,Yeah.,Yeah.
+clips/test/ES2014c_D_0071.wav,Okay.,Okay.
+clips/test/ES2014c_A_0072.wav,Alright.,All right
+clips/test/ES2014c_A_0073.wav,"Right, so shape of buttons simple.","Shape of buttons, simple."
+clips/test/ES2014c_A_0074.wav,Okay.,Okay...
+clips/test/ES2014d_A_0000.wav,So is Why not save that.,"So, can we not save that?"
+clips/test/ES2014d_D_0001.wav,"No, you'll ha have to open it up from elsewhere.",You'd have to open it up from elsewhere.
+clips/test/ES2014d_A_0002.wav,"Do you want to replace existing file, no.",already exist you want to places as if I don't know
+clips/test/ES2014d_D_0003.wav,And then find it.,and then find it.
+clips/test/ES2014d_A_0004.wav,spreadsheet.,Back to your spreadsheet.
+clips/test/ES2014d_A_0005.wav,"Yeah, but I've ta uh right, I'll just re-do it. That's the easiest way.","Yeah, but I'll take it out. Right. I'll just redo it. See, yes, we."
+clips/test/ES2014d_A_0006.wav,Right.,Right.
+clips/test/ES2014d_C_0007.wav,Well we've made our prototype anyway.,"Well, we've made our prototype anyway."
+clips/test/ES2014d_C_0008.wav,Mm-hmm.,Thank you.
+clips/test/ES2014d_A_0009.wav,Right.,Right.
+clips/test/ES2014d_A_0010.wav,"So So, we've got",So we've got
+clips/test/ES2014d_A_0011.wav,and whether it would uh,and whether it would
+clips/test/ES2014d_A_0012.wav,"So, there's no redesign. So that should uh Right, so, seems to me that the thing that I have to do is","So there's no redesign. So that should... Right, so it seems to me that the thing that I have to do is..."
+clips/test/ES2014d_A_0013.wav,is quickly find that uh,is quickly find that
+clips/test/ES2014d_B_0014.wav,Could we get this on the board just so we can see or do you mean do you have the figures there?,Quick as on the board.
+clips/test/ES2014d_A_0015.wav,Right..,"All right, well..."
+clips/test/ES2014d_B_0016.wav,'Kay this should be then.,"Okay, this should be the..."
+clips/test/ES2014d_A_0017.wav,"Okay, so, by the fact that we've got uh the simple chip and the uh kinetic energy source, we've got a single curved","Okay, so by the fact that we've got the simple chip and the kinetic energy source, we've got a single curved"
+clips/test/ES2014d_B_0018.wav,Have a push button interface.,They have a push button in its face.
+clips/test/ES2014d_A_0019.wav,"Whereas it would be the special colour would be for the So you would only have the one special button that was rubber, whereas the rest would be hard plastic.",whereas it would be the special color would be for the so you would only have the one special button that was rubber whereas the rest would be hard plastic.
+clips/test/ES2014d_A_0020.wav,"if we just had all the buttons as standard, except for the one red apple, then that would take care of that, I guess. We'd have one special colour and one special button form.","If we just had all the buttons as standard, except for the one red apple, then that would take care of that, I guess. We'd have one special color and one special button form."
+clips/test/ES2014d_D_0021.wav,Mm-hmm.,Mm-hmm.
+clips/test/ES2014d_A_0022.wav,And when,And when
+clips/test/ES2014d_A_0023.wav,I plugged that in last time remember it has to be under twelve and a half.,I plugged that in last time. Remember it has to be under 12 and a half.
+clips/test/ES2014d_D_0024.wav,You've just gone off the window into another one. It's on the bottom row.,You just cut off the window into another one. It's on the bottom row.
+clips/test/ES2014d_C_0025.wav,Maybe if you just minimise that one in the top right-hand corner of the little box. Yeah.,"Maybe if you just minimize that one in the top right hand corner of the little box, yeah."
+clips/test/ES2014d_A_0026.wav,"Now, right. Okay, so, but the point would be that if we uh",now right okay so but the point would be that if we
+clips/test/ES2014d_A_0027.wav,Okay.,Okay.
+clips/test/ES2014d_A_0028.wav,"So, that would",So that would
+clips/test/ES2014d_A_0029.wav,that would work out fine if uh,that will work out fine if
+clips/test/ES2014d_D_0030.wav,Mm-hmm.,Mm-hmm.
+clips/test/ES2014d_A_0031.wav,"Okay, that gives us twelve point seven","Okay, that gives us 12.7."
+clips/test/ES2014d_B_0032.wav,Um,Um
+clips/test/ES2014d_A_0033.wav,Right.,Right.
+clips/test/ES2014d_D_0034.wav,do.,dude
+clips/test/ES2014d_C_0035.wav,But I do think uh the v uh voice recognition thing would be more impressive than the fact that it's got no battery.,I do think the voice recognition thing would be more impressive than the fact that it's got no battery.
+clips/test/ES2014d_A_0036.wav,"Okay, but remember the main the only reason we were planning on having the voice recognition was so that they could find the remote if it got lost.","Okay, but remember the main, the only reason we were planning on having the Vice Recognition was so that you could find the remote if it got lost."
+clips/test/ES2014d_D_0037.wav,"Mm-hmm. Mm. Right okay um,","Right, okay."
+clips/test/ES2014d_D_0038.wav,"This is about the evaluation criteria that we use for the the prototype we've got here. And so the method is that the design team makes a prototype, and we evaluate the prototype against some criteria that we've formulated. And those ones are gonna be in response to sort of market research, and also finance, I guess.","This is about the evaluation criteria that we use for the prototype we've got here. The method is that the design team makes a prototype and we evaluate the prototype against some criteria that we've formulated. Those ones are going to be in response to market research and also finance, I guess."
+clips/test/ES2014d_D_0039.wav,"And do that on a scale from say true being one and false being seven, so if it's neither true nor false, then that's four.","and do that on a scale from true being 1 and false being 7. So if it's neither true nor false, then that's 4."
+clips/test/ES2014d_D_0040.wav,"So, I got a set of criteria just based on the marketing that we need to add in a financial one as well, at the end. Um so,",So I've got a set of criteria just based on the marketing that we need to add in a financial one as well at the end.
+clips/test/ES2014d_D_0041.wav,We have to say whether it's true or false that the product looks and feels fancy.,We have to say whether it's true or false that the product looks and feels fancy.
+clips/test/ES2014d_D_0042.wav,Um,Um...
+clips/test/ES2014d_D_0043.wav,The whether the product demonstrates technical innovation. Whether it's easy to use.,"Whether the product demonstrates technical innovation, whether it's easy to use."
+clips/test/ES2014d_D_0044.wav,"Right. So the first one is um, does the product look and feel fancy. So if we do a sort of a one",The first one is does the product look and feel fancy?
+clips/test/ES2014d_C_0045.wav,"Yeah, I'd maybe give it a","Yeah, maybe give it a..."
+clips/test/ES2014d_C_0046.wav,a two.,Two.
+clips/test/ES2014d_D_0047.wav,"So, false is seven, true is one, and","So false is seven, true is one."
+clips/test/ES2014d_D_0048.wav,So it doesn't It's pretty The prototype as it is isn't sort of um fulfilling the,The prototype as it is isn't fulfilling the...
+clips/test/ES2014d_A_0049.wav,"if you go for that, th that's at the high end 'cause that's point six, whereas down at uh just special colours uh is point two. Now you're trying to lose one point two, so it seems to me that if you're going for the sample sensors speaker, you're basically then having to go for the cheaper options on everything else.","If you go for that, that's at the high end because that's 0.6 whereas down it, just special colour is 0.2. Now you're trying to lose 1.2. So it seems to me that if you're going for the sample sensor speaker, you're basically then having to go for the cheaper options on everything else."
+clips/test/ES2014d_D_0050.wav,Mm-hmm.,Mm-hmm.
+clips/test/ES2014d_B_0051.wav,Okay.,you
+clips/test/ES2014d_D_0052.wav,the product.,Product.
+clips/test/ES2014d_C_0053.wav,How much of a difference would it make if we made the case in plastic?,How much of a difference would it make if we made the case in plastic?
+clips/test/ES2014d_A_0054.wav,"Well, okay, but","Well, okay, but..."
+clips/test/ES2014d_C_0055.wav,"Well, I suppose it's rubber as it is, isn't it.","But I suppose it's rubber as it is, isn't it?"
+clips/test/ES2014d_D_0056.wav,both the um,"Post the, um..."
+clips/test/ES2014d_A_0057.wav,I would've said about a two as well.,I would have said about a 2 as well.
+clips/test/ES2014d_C_0058.wav,Yeah.,Yeah.
+clips/test/ES2014d_D_0059.wav,Say about a three maybe?,say about three maybe.
+clips/test/ES2014d_A_0060.wav,The product is a recognisable real,"The product is a recognizable, real..."
+clips/test/ES2014d_D_0061.wav,Yeah.,Yeah.
+clips/test/ES2014d_D_0062.wav,"So yeah, pretty close to a two.","So yeah, pretty close to a 2."
+clips/test/ES2014d_D_0063.wav,I'm not sure.,I'm not sure.
+clips/test/ES2014d_C_0064.wav,we'll probably have to re-rate it.,We'll probably have to re-rate it.
+clips/test/ES2014d_A_0065.wav,"Yes, I would've thought so.","Yes, I would have thought so."
+clips/test/ES2014d_A_0066.wav,"the sample sensor and and sample speaker, which is your big item.",the sample sensor and sample speaker which is your big item.
+clips/test/ES2014d_A_0067.wav,Yes.,Yes.
+clips/test/ES2014d_A_0068.wav,Yep.,Yep.
+clips/test/ES2014d_D_0069.wav,"Okay, so tha","Okay, so"
+clips/test/ES2014d_D_0070.wav,Okay.,Okay.
+clips/test/ES2014d_D_0071.wav,"So, we've what have we what have we rid of. We got rid of",So what have we got rid of?
+clips/test/ES2014d_D_0072.wav,the plastic.,The plastic.
+clips/test/ES2014d_D_0073.wav,Yeah.,Yeah.
+clips/test/ES2014d_B_0074.wav,Um,Um...
+clips/test/ES2014d_D_0075.wav,"So I mean, we've got we got rid of the rubber case, but","We've got rid of the rubber case, but..."
+clips/test/ES2014d_D_0076.wav,"And then, the corporate identity.",and then corporate identity.
+clips/test/ES2014d_B_0077.wav,I think we've cut just about the same. We've maybe lost,I think we've kind of just about the same. We've maybe lost.
+clips/test/ES2014d_D_0078.wav,"part of the corporate identity, I don't know.","part of the corporate identity, I don't know."
+clips/test/ES2014d_D_0079.wav,Yeah.,Yeah.
+clips/test/ES2014d_C_0080.wav,"doing the whole thing in the kinda light shade of blue, like the casing.","doing the whole thing in the kind of light shade of blue, like the case."
+clips/test/ES2014d_D_0081.wav,Mm-hmm.,Mm-hmm.
+clips/test/ES2014d_C_0082.wav,But then what colour would you make the R_s?,but then what colour would you make the oars?
+clips/test/ES2014d_B_0083.wav,Yeah.,Thank you.
+clips/test/ES2014d_C_0084.wav,"Shouldn't we maybe lose a point on fashion, go to a three? 'Cause we've lost the overall spongy feel.","Shouldn't we maybe lose a point on fashion, Gordo or Three? Because we've lost the overall spongy feel."
+clips/test/ES2014d_B_0085.wav,Definitely lemon shaped.,"Definitely love you, sir."
+clips/test/ES2014d_D_0086.wav,"Did did you have to have a rubber case, though, for rubber buttons? Or was it the other way around?",Did you have to have a rubber case though for rubber buttons or was it the way around?
+clips/test/ES2014d_D_0087.wav,Saved two Euros on that.,Save two euros on that.
+clips/test/ES2014d_A_0088.wav,So what bit are we on to?,So what better we on to
+clips/test/ES2014d_B_0089.wav,Just in case we need that point two for lawsuits and such like.,"Just in case we knew that, 0.2 for losses."
+clips/test/ES2014d_A_0090.wav,"Oh drats, I've botched that, haven't I.",hmm... threats of botch that have been
+clips/test/ES2014d_C_0091.wav,So were we aiming for a certain target on that scale?,So will we aim in for a certain target on that scale?
+clips/test/ES2014d_D_0092.wav,"Well, we're aiming for um one for all of them.","Oh, right, one for all of them."
+clips/test/ES2014d_D_0093.wav,I guess we just have to adjust things to,I guess we just have to adjust things to...
+clips/test/ES2014d_D_0094.wav,get it i in the,get it in there
+clips/test/ES2014d_D_0095.wav,"Yeah, I think","Yeah, I think."
+clips/test/ES2014d_C_0096.wav,So do we have anything else to discuss?,So do we have anything else to discuss?
+clips/test/ES2014d_D_0097.wav,I don't know. What's on the agenda?,I don't know what's on the agenda.
+clips/test/ES2014d_A_0098.wav,"Right, okay um","Right, okay."
+clips/test/ES2014d_A_0099.wav,What's happened here?,What's happened to you?
+clips/test/ES2014d_A_0100.wav,"Right, okay um",right okay
+clips/test/ES2014d_A_0101.wav,Mm.,Mmm
+clips/test/ES2014d_A_0102.wav,"Right, okay um, Right. So we got","Right, okay. Right, so we've got..."
+clips/test/ES2014d_A_0103.wav,the finance bit and the Excel project and the We've done the redesign. So we're now on to project process.,the finance bit and the Excel project and we've done the redesign so we're now on to project process.
+clips/test/ES2014d_A_0104.wav,"So what did you and remembering that nobody's just over the curtain. So, um",So what did you... and remembering that nobody's just over the curtain.
+clips/test/ES2014d_D_0105.wav,Finish your meeting now.,Finish your meeting now.
+clips/test/ES2014d_A_0106.wav,"I suppose the easiest way of doing it is to put some notes down, which I will do.","as opposed to the easiest way of doing it is to put some notes down, which I will do."
+clips/test/ES2014d_D_0107.wav,Okay.,Okay.
+clips/test/ES2014d_A_0108.wav,"Project evaluation. So, um",a predictive evaluation.
+clips/test/ES2014d_A_0109.wav,Creativity.,creativity.
+clips/test/ES2014d_D_0110.wav,I thought some of the divisions though between sort of the individual meetings were a bit arbitrary.,I thought some of the divisions between the individual meetings were a bit arbitrary.
+clips/test/ES2014d_C_0111.wav,I think it maybe could have been a slightly more creative project. I mean a remote control isn't the most um,"I think it maybe could have been a slightly more creative project. I mean, a remote control isn't the most"
+clips/test/ES2014d_B_0112.wav,"Yeah, I guess we all had separate ideas and then discussed them.","Yeah, I guess we all had separate ideas in the discussion."
+clips/test/ES2014d_D_0113.wav,high definition D_V_D_ and,high definition DVD.
+clips/test/ES2014d_D_0114.wav,Yeah.,Yeah.
+clips/test/ES2014d_C_0115.wav,But we can't really all fairly comment on leadership because you are the Project Manager. You were the leader. So our experience of leadership wasn't really,"People can't really all fairly comment on leadership because you were the project manager, you were the leader. So our experience of leadership wasn't really..."
+clips/test/ES2014d_D_0116.wav,Yeah.,Yeah.
+clips/test/ES2014d_A_0117.wav,"Now, I'd much rather be in marketing but I certainly didn't get this uh computer to work as well as I would have liked. However, um Alright uh means, so whiteboard um so really, it's uh equipment. Oh.","Now I'm much more of a fan marketer, but... I certainly didn't get this computer to work as well as I would have liked. However... Alright, so whiteboard, so really it's equipment."
+clips/test/ES2014d_D_0118.wav,"Kinetic powered remote control. Um,",Kinetic powered remote control
+clips/test/ES2014d_D_0119.wav,what was the other one?,But we see the one.
+clips/test/ES2014d_A_0120.wav,um,"Okay, part..."
+clips/test/ES2014d_A_0121.wav,and uh,and
+clips/test/ES2014d_A_0122.wav,voice,Voice
+clips/test/ES2014d_A_0123.wav,"uh, was it voice activated um",with a voice activated.
+clips/test/ES2014d_A_0124.wav,"Uh, so we don't re So really",So we don't really... So really...
+clips/test/ES2014d_A_0125.wav,"I tried to save this the last time at twelve point three, and it didn't seem to have saved anywhere. Mind you, the the figure last was was different, but it should be poss",I tried to save this the last time at 12.3 and it doesn't seem to have saved anywhere. Mind you the figure last time was different but it should be posted.

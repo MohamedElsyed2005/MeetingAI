@@ -1,0 +1,47 @@
+{
+  "vad": {
+    "frame_ms": 30.0,
+    "hop_ms": 10.0,
+    "margin_db": 12.0,
+    "threshold_db": null,
+    "abs_floor_db": -55.0,
+    "min_dynamic_range_db": 6.0,
+    "noise_pct": 5.0,
+    "level_pct": 99.0,
+    "peak_guard_db": 6.0,
+    "min_speech_s": 0.25,
+    "merge_gap_s": 0.4,
+    "pad_s": 0.1,
+    "max_chunk_s": 30.0,
+    "split_search_s": 5.0
+  },
+  "num_speakers": 4,
+  "clip_level": {
+    "baseline": {
+      "wer": 0.1631753031973539,
+      "n": 575,
+      "ref_words": 6349,
+      "sub": 404,
+      "del": 501,
+      "ins": 131,
+      "skipped_empty_ref": 47,
+      "asr_seconds": 97.46966259999317,
+      "audio_seconds": 2485.054,
+      "rtf": 0.039222351948888505,
+      "n_clips": 622
+    },
+    "finetuned": {
+      "wer": 0.13702945345723735,
+      "n": 575,
+      "ref_words": 6349,
+      "sub": 455,
+      "del": 211,
+      "ins": 204,
+      "skipped_empty_ref": 47,
+      "asr_seconds": 97.26312769998913,
+      "audio_seconds": 2485.054,
+      "rtf": 0.03913924111910209,
+      "n_clips": 622
+    }
+  }
+}
